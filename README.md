@@ -77,8 +77,8 @@ Teknik yetkinliğimi artırmak, gerçek dünya problemlerine yönelik çözümle
 
 ## 📫 İletişim
 
-- LinkedIn: [(ekleyebilirsin)](https://www.linkedin.com/in/mustafa-necati-ölmez-6a7923286/)  
-- E-posta: mustafanecati.ölmez@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mustafa-necati-ölmez-6a7923286/
+- E-posta: mustafanecati.olmez@gmail.com
 
 ---
 
